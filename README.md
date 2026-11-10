@@ -6,10 +6,10 @@
   />
 </p>
 
-<h1 align="center">Bonjour, je suis Emmanuel 👋</h1>
+<h1 align="center">Bonjour, je suis Emmanuel, Senior Data/AI Lead & Fondateur d'AiPowerYou.👋</h1>
 
 <p align="center">
-  <strong>Fondateur d’AiPowerYou — Consultant senior Data & IA</strong>
+  <strong>je concrétise la stratégie Data/IA en produits performants et gouvernés avec rigueur</strong>
 </p>
 
 AiPowerYou transforme les ambitions Data et IA des entreprises en produits fiables, adoptés et performants en production.
