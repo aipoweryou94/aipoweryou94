@@ -1,7 +1,7 @@
 <p align="center">
   <img
     src="./assets/aipoweryou-tech-banner.gif"
-    alt="AiPowerYou — Data & AI from POC to Production"
+    alt="AiPowerYou — Strategy, Architecture & Cross-Stack Forward-Deployed AI Engineering"
     width="100%"
   />
 </p>
